@@ -1,6 +1,6 @@
 import PocketBase from 'pocketbase';
 
-export const pb = new PocketBase('https://some-lines-allow.loca.lt');
+export const pb = new PocketBase('https://legal-taxes-rhyme.loca.lt');
 
 pb.beforeSend = (req) => {
   req.headers['bypass-tunnel-reminder'] = 'true';
