@@ -1,3 +1,2 @@
 import PocketBase from 'pocketbase';
-
-export const pb = new PocketBase('https://tired-insects-move.loca.lt');
+export const pb = new PocketBase('https://some-bushes-help.loca.lt');
