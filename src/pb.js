@@ -1,9 +1,7 @@
 import PocketBase from 'pocketbase';
 
-// ✅ Актуальный URL от LocalTunnel
-export const pb = new PocketBase('https://some-bushes-help.loca.lt');
+export const pb = new PocketBase('https://metal-peaches-enter.loca.lt');
 
-// 🛡️ Обходим заглушку LocalTunnel (обязательно!)
 pb.beforeSend = (req) => {
   req.headers['bypass-tunnel-reminder'] = 'true';
 };
